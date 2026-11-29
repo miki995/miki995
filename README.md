@@ -48,7 +48,3 @@ I'm a frontend engineer with 11+ years of experience. Today I work on a large An
 ## Get in touch
 
 Open to interesting frontend and architecture conversations. Reach me on [LinkedIn](https://www.linkedin.com/in/miki95).
-
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=miki995&layout=compact&hide_border=true&theme=tokyonight&langs_count=6" alt="Top languages" height="150"/>
-</p>
