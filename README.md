@@ -21,6 +21,7 @@ I'm a frontend engineer with 11+ years of experience. Today I work on a large An
 - **Complex data UIs**: price catalogs, product tables, 3D and product configurators, admin tooling
 - **Architecture**: NgModules to standalone and signals migration, NgRx with a query-facade layer, shared component libraries
 - **Quality**: typed reactive forms, strict conventions, Jest-tested helpers, QA plans for every feature branch
+- **Performance and automation**: faster CI builds (parallel builds on GitHub Actions and Bitbucket Pipelines), and automated translation workflows that cut localization costs
 - **Backend**: I also work on the backend, building and fixing APIs (Node.js, TypeScript, Java) and shipping features end to end
 - **Open source**: maintainer of an Angular library used by developers worldwide (see below)
 
@@ -36,8 +37,8 @@ I'm a frontend engineer with 11+ years of experience. Today I work on a large An
 ## Tech stack
 
 **Core:** TypeScript · Angular · RxJS · NgRx · Signals · SCSS · PrimeNG
-**Also:** React · Redux · Node.js · REST APIs · Java · Jest · Docker · Git · CI/CD (GitHub Actions)
-**Earlier career:** Java, Android, Swift, C#. This is where I learned fundamentals, from a Google and Facebook scholarship through Udacity nanodegrees.
+**Also:** React · Redux · Node.js · REST APIs · Java · Jest · Docker · Git · CI/CD (GitHub Actions, Bitbucket Pipelines)
+**Earlier career:** Java, Android, Swift, C#. This is where I learned fundamentals, through a Google and Facebook scholarship.
 
 ## Background
 
