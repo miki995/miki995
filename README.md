@@ -22,7 +22,7 @@ I'm a frontend engineer with 11+ years of experience. Today I work on a large An
 - **Architecture**: NgModules to standalone and signals migration, NgRx with a query-facade layer, shared component libraries
 - **Quality**: typed reactive forms, strict conventions, Jest-tested helpers, QA plans for every feature branch
 - **Performance and automation**: faster CI builds (parallel builds on GitHub Actions and Bitbucket Pipelines), and automated translation workflows that cut localization costs
-- **Backend**: I also work on the backend, building and fixing APIs (Node.js, TypeScript, Java) and shipping features end to end
+- **Backend**: at HiveCPQ I also work on the backend, building and fixing APIs (Node.js, TypeScript, Java) and shipping features end to end
 - **Open source**: maintainer of an Angular library used by developers worldwide (see below)
 
 ## Featured work
@@ -42,7 +42,7 @@ I'm a frontend engineer with 11+ years of experience. Today I work on a large An
 
 ## Background
 
-- **HiveCPQ**: Frontend Engineer (current)
+- **HiveCPQ**: Frontend Engineer (current). Also contribute to the backend API, CI/CD pipelines and translation automation
 - **Innovic**: Software Engineer
 - **Upwork**: freelance full-stack and frontend work for international clients
 - **Education**: Bachelor of Mathematics and Computer Science · Google and Facebook scholarship
